@@ -1,0 +1,67 @@
+.main-container {
+  display: flex;
+  flex-direction: row;
+  border: 1px solid gray;
+  width: 600px;
+  height: 110px;
+  border-radius: 10px;
+  padding: 10px;
+}
+.top-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 1px solid gray;
+  width: 400px;
+  border-radius: 10px;
+}
+.image {
+  height: 100px;
+  width: 100px;
+  border-radius: 100%;
+ 
+}
+.btn-container {
+  display: flex;
+ align-items: end;
+ flex-direction: column;
+ justify-content: center;
+ 
+
+}
+
+.name {
+  font-size: 20px;
+  padding-left: 10px;
+  color: black;
+  margin-right: 5px;
+
+}
+.time {
+  font-size: 15px;
+  padding-left: 10px;
+  color: blue;
+
+
+}
+.confirm {
+background-color: blue;
+padding: 10px 40px ;
+border: none;
+margin-bottom: 10px;
+border-radius: 10px;
+color: white;
+
+}
+.delete {
+background-color: lightgray;
+padding: 10px 40px ;
+border: none;
+margin-bottom: 10px;
+border-radius: 10px;
+color: black;
+}
+.name-container {
+  display: flex;
+  margin-right: 10px;
+}
