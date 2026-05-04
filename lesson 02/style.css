@@ -1,0 +1,26 @@
+.main-container {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+
+
+}
+
+.Login-container {
+  background-color: rgb(25, 25, 178);
+  color: white;
+  border-color: black;
+  border-radius: 2px;
+  padding:10px 10px ;
+
+
+}
+
+.Signin-container {
+  background-color: green;
+  color: white;
+  border-color: black;
+  border-radius: 2px;
+  padding: 10px 10px;
+
+}

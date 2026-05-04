@@ -1,0 +1,67 @@
+.test {
+  background-color: brown;
+  margin: 10px 10px;
+}
+
+#cover-page {
+  background-color: blueviolet;
+  margin: 10px 10px;
+}
+
+.any-name{
+  background-color: aqua;
+  margin: 10px 10px;
+}
+
+.any-time {
+  background-color: rgb(55, 255, 0);
+  margin: 10px 10px;
+}
+
+.color {
+  background-color: #FF0;
+  margin: 10px 10px;
+}
+
+#pixcell-test {
+  background-color: rgb(18, 159, 235);
+  margin: 10px 10px;
+  font-size: 35px;
+
+}
+
+#rem-test {
+  background-color: rgb(194, 72, 89);
+  margin: 10px 10px;
+  font-size: 5rem;
+  
+
+}
+
+#em-test {
+  background-color: rgba(63, 38, 164, 0.674);
+  margin: 10px 10px;
+  font-size: 10em;
+
+}
+
+.persent-test {
+  background-color: rgb(178, 94, 153);
+  margin: 10px 10px;
+  font-size: 35%;
+
+}
+
+.vh-test {
+  background-color: rgb(51, 99, 70);
+  margin: 10px 10px;
+  font-size: 20vh;
+
+}
+
+.vw-test {
+  background-color: rgb(255, 0, 200);
+  margin: 10px 10px;
+  font-size: 20vw;
+
+}

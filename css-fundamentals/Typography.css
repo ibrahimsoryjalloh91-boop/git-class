@@ -1,0 +1,15 @@
+.head-title{
+    font-family: "Merriweather", sans-serif;
+    font-size: 2rem;
+}
+.sub-content{
+    font-family: "Merriweather", sans-serif;
+    font-size: .8rem;
+    font-weight: 300;
+    line-height: 20px;
+    text-align: center;
+    text-decoration: none;
+}
+.link-to{
+    text-decoration: none;
+}

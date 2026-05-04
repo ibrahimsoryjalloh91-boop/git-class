@@ -1,0 +1,86 @@
+.main-container {
+  display: flex;
+  flex-direction: column;
+
+}
+
+.main1{
+  height: 100px;
+  width: 320px;
+  border: 1px solid lightgrey;
+  display: flex;
+}
+
+.main2 {
+  margin-top:1px;
+  height: 100px;
+  width: 320px;
+  border: 1px solid lightgrey;
+  display: flex;
+}
+
+.Image-container {
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  margin-top: 10px;
+}
+.image {
+  height: 50px ;
+  width:50px ;
+  border-radius: 100% ;
+  margin-left: 10px;
+  
+}
+
+.mid {
+  margin: 0px 5px;
+  margin-top: 10px;
+  
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+  border-color: white ;
+ 
+ 
+}
+
+h2 {
+  margin: 0px;
+  text-align: center;
+
+}
+
+p {
+  margin: 0px;
+  text-align: center;
+}
+
+.time {
+  color: rgb(62, 62, 240);
+}
+
+.Confirm-button {
+  background-color: blue;
+  color: white;
+  margin-bottom: 10px;
+  padding: 5px 8px ;
+  border: none;
+
+
+  
+
+
+}
+
+.delete-button {
+  background-color: lightgray;
+  color: white;
+  margin-bottom: 10px;
+  padding: 5px 8px ;
+  border: none;
+
+}

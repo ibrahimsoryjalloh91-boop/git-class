@@ -1,0 +1,31 @@
+.main-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.image{
+    border-radius: 100%;
+    width: 100px;
+    height: 100px;
+}
+.details-container{
+     margin-left: 20px;
+}
+.buttons-container{
+    display: flex;
+    flex-direction: row; 
+}
+.confirm-btn, .delete-btn{
+    padding: 8px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.confirm-btn{
+    background-color: rgb(6, 6, 184);
+    color: white;
+}
+.delete-btn{
+    margin-left: 5px;
+}

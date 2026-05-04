@@ -1,0 +1,18 @@
+.container{
+    background-color: red;
+    color: white;
+}
+.any-name{
+    background-color: rgb(0,0,0);
+    font-size: 1em;
+    /* width: 50vh; */
+    /* height: 70vh; */
+    width: 300px;
+    height: 500px;
+}
+
+#cover-page{
+    background-color: #386641;
+    color: white;
+    font-size: 1rem;
+}
